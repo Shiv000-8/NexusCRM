@@ -1,0 +1,8 @@
+.env
+backend/crm_config.json
+backend/session.key
+backend/__pycache__/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/

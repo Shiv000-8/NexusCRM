@@ -1,0 +1,21 @@
+{
+  "name": "nexuscrm-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "bootstrap": "node server.js --bootstrap",
+    "init-db": "node server.js --init-db",
+    "reset-admin": "node server.js --reset-admin",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "mysql2": "^3.27.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
